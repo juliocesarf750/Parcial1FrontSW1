@@ -1,0 +1,179 @@
+.pagina_proyectos_compartidos{
+  background: url('https://firebasestorage.googleapis.com/v0/b/agendaescolar-cd300.appspot.com/o/pngegg%20(13).png?alt=media&token=e465729a-f37b-4eeb-a74d-02a63f772d85');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    width: 100%;
+    height: 92.8vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.pagina_proyectos_contenedor_titulo_compartidos{
+  width: 100%;
+  background: rgb(255, 255, 255);
+  border-radius: 10px;
+  height: 50px;
+  margin-bottom: -20px;
+  display: flex;
+}
+
+.pagina_proyectos_contenedor_titulo_compartidos h1{
+  margin: auto;
+  font-size: 20px;
+}
+
+.pagina_proyectos_contenedor_compartidos{
+  width: 80%;
+  height: auto;
+  padding-bottom: 20px;
+  background: rgb(255, 255, 255);
+  margin: 2% auto;
+  border-radius: 10px;
+  box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.151)
+}
+
+.cabezara_proyectos_buscador_agregar_compartidos{
+  width: 100%;
+  height: 77px;
+  border-bottom: 2px solid rgb(218, 218, 218);
+}
+
+
+.pagina_proyectos_buscador_compartidos{
+  width: 80%;
+ 
+  margin: auto;
+  padding-top: 22px;
+  
+}
+
+.pagina_proyectos_buscador_compartidos input{
+    width: 98%;
+    height: 37px;
+    border: 1px solid rgb(211, 211, 211);
+    outline: none;
+    
+    padding-left:10px;
+    padding-right: 10px;
+    border-radius: 5px;
+    background: rgb(245, 245, 245);
+}
+
+.pagina_proyectos_agregar_compartidos{
+  float: right;
+  padding: 17px;
+  margin-right: 50px;
+}
+
+.pagina_proyectos_agregar_compartidos button{
+    height: 44px;
+    border: none;
+    width: 150px;
+    background: #000000;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.16);
+}
+
+
+.contenedor_cards_compartidos{
+   width: 87%;
+   height: auto;
+   margin:0px auto;
+   background: rgb(255, 255, 255);
+  
+   display: flex;
+   flex-wrap: wrap;
+  ;
+}
+
+.cards_compartidos{
+  width: 250px;
+  height: 200px;
+  background: #ffb923;
+  margin: 10px;
+  padding: 10px;
+  box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.153);
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+}
+
+.cards_agregar_compartidos{
+  width: 250px;
+  height: 200px;
+  background:#ffb923 url('https://firebasestorage.googleapis.com/v0/b/agendaescolar-cd300.appspot.com/o/pngegg%20(5).png?alt=media&token=1087f2a5-d36a-43ba-9b26-ad2cc67134f5');
+  background-size: 120px;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 10px;
+  padding: 10px;
+  box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.153);
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cards_compartidos button{
+    margin-top: 5px;
+    height: 33px;
+    width: 30px;
+    border: none;
+    border-radius: 5px;
+    background: rgb(255, 255, 255);
+    color: rgb(81, 81, 81);
+}
+
+.cards_buttons_compartidos{
+    
+    width: 150px;
+    margin: auto;
+    margin-top: 10px;
+  
+    
+}
+
+.cards_buttons_compartidos button{
+    margin: 5px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    background: white;
+    padding: 5px;
+}
+
+.add_proyectos_compartidos{
+    width: 159px;
+    height: 159px;
+    background: rgb(245, 245, 245) url('https://firebasestorage.googleapis.com/v0/b/agendaescolar-cd300.appspot.com/o/pngegg%20(6).png?alt=media&token=7f6ed152-c82a-4f1d-99a8-d5e40872c8d0');
+    background-size: 170px;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 10px;
+    padding: 30px;
+    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.153);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cards_descripcion_compartidos{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+.cards_descripcion_compartidos h1{
+   font-size: 20px;
+   margin: auto;
+   color: rgb(69, 69, 69);
+  
+}
+
+.cards_descripcion_compartidos p{
+    color: #454545;
+}
+

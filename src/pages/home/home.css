@@ -1,0 +1,53 @@
+
+
+
+.pagina_home {
+  width: 100%;
+  height: 92.8vh;
+  background: url('https://firebasestorage.googleapis.com/v0/b/agendaescolar-cd300.appspot.com/o/pngegg%20(13).png?alt=media&token=e465729a-f37b-4eeb-a74d-02a63f772d85');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+}
+
+
+
+
+.contenedor_cards_misproyectos{
+   width: auto;
+   height: 240px;
+   margin: 8% auto;   
+   display: flex;
+   padding: 10px;
+   flex-wrap: wrap;
+   border-radius: 10px;
+   background:rgb(255, 255, 255)
+  ;
+}
+
+.cards_misproyectos{
+  width: 350px;
+  height: 200px;
+  backdrop-filter: blur(10px); /* Desenfoque de fondo */
+  background: #ffb923;
+  margin: 10px;
+  padding: 10px;
+  box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.153);
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cards_misproyectos:hover{
+  background:#ffb923;
+}
+
+.cards_misproyectos h1{
+  margin: auto;
+  font-size: 23px;
+  text-align: center;
+  color: #505050;
+}
+

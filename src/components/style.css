@@ -1,0 +1,146 @@
+.navbar{
+  width: 100%;
+  height: 7vh;
+
+  display: flex;
+  flex-direction: column;
+  border-bottom:2px solid rgb(221, 221, 221);
+
+}
+
+.navbarcomponent{
+  width: 100%;
+  max-width: 1400px;
+  
+  
+  margin: auto;
+  height: 7vh;
+}
+
+.navbarlogo{
+  width: auto;
+  height: auto;
+  float: left;
+  padding: 1.6vh;
+  
+}
+
+.navbarlogo h1{
+  font-size: 20px;
+  
+}
+
+
+.navbarbotones{
+  width: auto;
+  height: auto;
+  float: right;
+  margin: auto;
+  padding: 1.3vh;
+
+  
+  
+}
+
+.navbarbotones button{
+  margin: auto;
+  height: 40px;
+  width: 100px;
+  
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 20px;
+    border: 2px solid black;
+    z-index: 1000;
+    
+  }
+  
+  .modal input, .modal select {
+    margin-top: 10px;
+  }
+  
+  .modal button {
+    margin: 10px;
+  }
+  
+  .exportarxmi{
+    
+  }
+  
+  .exportarxmi h2{
+    margin-top: 10px;
+  }
+
+  .exportarxmi button{
+    width: 100%;
+    height: 35px;
+    margin-top: 15px;
+    border: none;
+    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.151);
+    cursor: pointer;
+  }
+
+  .menu_board{
+
+  }
+
+  .menu_board button{
+    width: 100%;
+    height: 35px;
+    margin-top: 5px;
+    border: none;
+    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.151);
+    cursor: pointer;
+  }
+
+
+  .titulo_sidebar_proyecto{
+    width: 100%;
+    height: auto;
+    
+    display: flex;
+    flex-direction: column;
+
+  }
+
+  .titulo_sidebar_proyecto h1{
+    color: black;
+    font-size: small;
+  }
+
+  .titulo_sidebar_proyecto h2{
+    color: black;
+    font-size: 15px;
+    font-style: normal;
+    margin-bottom: 0px;
+    text-align: left;
+
+  }
+
+  .titulo_sidebar_proyecto p{
+    color: black;
+    font-size: 15px;
+    font-style: normal;
+    margin-bottom: 10px;
+    text-align: left;
+
+  }
+
+
+
+  .titulo_sidebar_proyecto h3{
+     margin-bottom: 0px;
+     text-align: center;
+     font-size: 18px;
+  }
+  
